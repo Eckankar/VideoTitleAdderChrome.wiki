@@ -1,7 +1,10 @@
 ## Changelog
 
 ## 1.3.0 (2013-01-25)
-* Display 
+* Display icon next to restricted video links.
+* Don't display embed/restricted icons next to image links.
+* Support for y2u.be-links.
+* Fix embed on reddit.
 
 ## 1.2.6 (2013-01-17)
 * Make images display properly in popup on reddit comment links.
