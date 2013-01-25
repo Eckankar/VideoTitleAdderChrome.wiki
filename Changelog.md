@@ -1,0 +1,19 @@
+## Changelog
+
+## 1.3.0 (2013-01-25)
+* Display 
+
+## 1.2.6 (2013-01-17)
+* Make images display properly in popup on reddit comment links.
+
+## 1.2.3 (2012-12-29)
+* Add option to show video length.
+
+## 1.2.2 (2012-12-05)
+* Updated to new extension format.
+* Performance improvements.
+
+## 1.2.0 (2012-02-19)
+* Almost complete rewrite of the extension.
+* Added tooltips with thumbnails and rating display.
+* Source code put on github: https://github.com/Eckankar/YoutubeTitleAdderChrome
