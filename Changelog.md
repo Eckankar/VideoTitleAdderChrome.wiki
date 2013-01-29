@@ -1,5 +1,8 @@
 ## Changelog
 
+## 1.3.1 (2013-01-29)
+* Handle links being inserted into pages much more reliably.
+
 ## 1.3.0 (2013-01-25)
 * Display icon next to restricted video links.
 * Don't display embed/restricted icons next to image links.
