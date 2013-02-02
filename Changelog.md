@@ -1,5 +1,8 @@
 ## Changelog
 
+## 1.3.2 (2013-02-02)
+* Stop extension from replacing links in Twitter input box.
+
 ## 1.3.1 (2013-01-29)
 * Handle links being inserted into pages much more reliably.
 
