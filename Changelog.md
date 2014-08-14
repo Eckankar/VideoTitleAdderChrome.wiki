@@ -1,5 +1,8 @@
 ## Changelog
 
+## 1.4.0 (2014-08-14)
+* Rename extension to Video Title Adder to conform with Google's branding guidelines.
+
 ## 1.3.2 (2013-02-02)
 * Stop extension from replacing links in Twitter input box.
 
