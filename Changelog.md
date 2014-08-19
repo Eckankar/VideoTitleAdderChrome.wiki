@@ -1,6 +1,6 @@
 ## Changelog
 
-## 1.4.0 (2014-08-14)
+## 1.4.0 (2014-08-19)
 * Rename extension to Video Title Adder to conform with Google's branding guidelines.
 * Update embed icon to conform with Google's branding guidelines.
 * Add option to have embed button on left side of links.
