@@ -1,5 +1,8 @@
 ## Changelog
 
+## 1.4.1 (TBA)
+* Remove embed icon from reddit thumbnails.
+
 ## 1.4.0 (2014-08-19)
 * Rename extension to Video Title Adder to conform with Google's branding guidelines.
 * Update embed icon to conform with Google's branding guidelines.
