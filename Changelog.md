@@ -1,7 +1,13 @@
 ## Changelog
+## 1.4.4 (TBA):
+* Migrate to qTip2 for tooltips. (Fixes issues with positioning.)
 
-## 1.4.1 (TBA)
+## 1.4.3 (---):
+* Fix bug in ratings display, which arose from switching to YouTube API v3.
+
+## 1.4.2 (---)
 * Remove embed icon from reddit thumbnails that lack an image.
+* Switch to using YouTube API v3. (Sadly this breaks the restricted videos feature.)
 
 ## 1.4.0 (2014-08-19)
 * Rename extension to Video Title Adder to conform with Google's branding guidelines.
