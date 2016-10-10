@@ -1,5 +1,8 @@
 ## Changelog
-## 1.4.4 (TBA):
+## 1.4.5 (TBA):
+* Add a 1 second delay before opening the tooltip. (Thanks to Estevan Jantsk)
+
+## 1.4.4 (---):
 * Migrate to qTip2 for tooltips. (Fixes issues with positioning.)
 
 ## 1.4.3 (---):
